@@ -1,0 +1,18 @@
+{
+  "name": "gmail-blocker-frontend",
+  "version": "1.0.0",
+  "description": "Gmail Email Clustering Frontend",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx http-server public -p 3000 -o",
+    "dev": "npx http-server public -p 3000 -o"
+  },
+  "dependencies": {
+    "@react-oauth/google": "^0.12.2",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
